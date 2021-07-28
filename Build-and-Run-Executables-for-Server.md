@@ -1,5 +1,5 @@
 # Build Game Server
-1. [Add Linux Module to Unity for Server Builds](Add Linux Module to Unity for Server Builds)
+1. [[Add Linux Module to Unity for Server Builds]]
 2. Select `Build -> Build Server (Linux)`  
 ![image](uploads/f766f851036994062e3d44c37f4b1798/image.png)
 
