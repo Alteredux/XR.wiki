@@ -13,10 +13,13 @@
 2. Upload the zip file to the server and unzip it.
 3. Copy the MatchUpServer file from MatchUpServer/bin/debug or MatchUpServer/bin/release.
 4. Open the Builds/Linux/Server folder inside the server and paste the MatchUpServer file.
-5. Copy the file named portpicker.py in MatchUpServer/src and paste it in Builds/Linux/Server.
+5. Download the [portpicker.py](https://github.com/google/python_portpicker/blob/main/src/portpicker.py) script from Github and put it in Builds/Linux/Server.
+6. If not available, download from here: [portpicker.py](uploads/52c4177bbc68ff20b18a53d348675bac/portpicker.py)
 
 # Setup Server
-Install Python using `sudo apt install python`
+1. Install Python using `sudo apt install python`
+2. Limit port range for port picking using `sudo sysctl -w net.ipv4.ip_local_port_range="15000 25000"`  
+(the portpicker.py script picks a random available port for each created room)
 
 # Run Server
 The matchmaking server is responsible for launching and killing game servers. Therefore, we only need to launch the matchmaking server.

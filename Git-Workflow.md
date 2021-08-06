@@ -12,5 +12,7 @@ Since the Alteredux dev team does not use Git, we are making a slight alteration
    - .gitattributes file
 3. Unzip the release in the root folder of the project
 4. Commit changes
-5. Merge alteredux branch into master
-6. Merge master branch into develop
+5. Merge master branch into alteredux
+6. Test and fix potential errors
+7. Merge alteredux branch into master
+8. Merge master branch into develop
