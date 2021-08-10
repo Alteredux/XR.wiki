@@ -12,5 +12,8 @@
 ## Server
 [[Create a Lightsail to run the server]]  
 [[Add Linux Module to Unity for Server Builds]]  
-[[Build and Run Executables for Server]]  
-[[Configure Client to Connect to the AWS Server]]  
+[[Build and Run Executables for Server]]   
+
+## Client
+[[Use ParrelSync to Test Multiple Clients in Unity Editor]]  
+[[Configure Client to Connect to the AWS Server]] 
