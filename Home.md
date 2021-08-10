@@ -17,3 +17,6 @@
 ## Client
 [[Use ParrelSync to Test Multiple Clients in Unity Editor]]  
 [[Configure Client to Connect to the AWS Server]] 
+
+## Issues
+[[Known Bugs and Issues]]
